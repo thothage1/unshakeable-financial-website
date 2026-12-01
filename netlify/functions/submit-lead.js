@@ -133,6 +133,7 @@ exports.handler = async (event) => {
     'agent-interest':            'agent-inquiry',
     'rate-review':               'rate-review',
     'contact-form':              'contact-form',
+    'family-protection-check':   'family-protection',
   };
   if (sourceTagMap[formName]) {
     contact.tags.push(sourceTagMap[formName]);
