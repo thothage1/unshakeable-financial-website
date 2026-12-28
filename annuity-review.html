@@ -341,6 +341,15 @@ document.head.appendChild(o)}initApollo();</script>
     .logo{white-space:normal;font-size:1.15rem;line-height:1.15;min-width:0;}
     .nav-hamburger{flex:none;}
   }
+  /* Phones: show the quick form on the first screen. Same wording, moved below the form. */
+  .hero-sub-mobile{display:none}
+  @media(max-width:760px){
+    .page-hero{min-height:0;padding-top:80px;padding-bottom:1rem}
+    .page-hero .page-hero-sub,.page-hero .hero-cta{display:none}
+    .page-hero-content h1{margin-bottom:.5rem}
+    .quick-req{padding-top:1rem}
+    .hero-sub-mobile{display:block;margin:1.5rem auto 0;text-align:center;color:var(--muted);line-height:1.7}
+  }
 </style>
 <script src="/js/lead-backup.js"></script>
 </head>
@@ -431,6 +440,7 @@ document.head.appendChild(o)}initApollo();</script>
       <label class="quick-consent"><input type="checkbox" id="qr-consent"> <span>I agree that Unshakeable Financial Partners LLC and its licensed agents may contact me at the phone number and email above about life insurance and annuities, including by calls and texts that use automated technology. Consent is not required to buy anything. Message and data rates may apply. Reply STOP to opt out. See our <a href="/privacy">Privacy Policy &amp; SMS Terms</a>.</span></label>
       <button class="btn btn-gold btn-lg" id="qr-submit" onclick="submitQuickRequest()">Get My Free Rate Review →</button>
       <p class="quick-alt">Prefer to talk now? <a href="tel:4352323234">Call</a> or <a href="sms:4352323234">text</a> Trace at (435) 232-3234.</p>
+      <p class="hero-sub-mobile">When a bank CD matures or a fixed annuity reaches the end of its guarantee period, it often renews at whatever rate is offered unless you act. Before you roll it over, get a free side-by-side look at your current renewal and guaranteed options from multiple insurance companies, including whether keeping what you have is your best choice.</p>
     </div>
   </div>
 </section>
